@@ -1,1 +1,3 @@
-Welcome to the text wiki!
+# Personal Notes
+
+* [JavaScript](JavaScript)
