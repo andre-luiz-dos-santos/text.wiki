@@ -1,3 +1,0 @@
-# Personal Notes
-
-* [JavaScript](JavaScript)
