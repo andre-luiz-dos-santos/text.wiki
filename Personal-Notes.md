@@ -1,3 +1,3 @@
 # Personal Notes
 
-* [NodeJS](nodejs)
+* [JavaScript](js)
