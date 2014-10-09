@@ -22,13 +22,13 @@ Change the cursor-size as desired, and then set scaling-factor to 1.
 ## Mousetweaks
 
 ### Double Click
-    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType &lt;2>
+    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType <2>
 
 ### Hold Click
-    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType &lt;1>
+    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType <1>
 
 ### Right Click
-    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType &lt;0>
+    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType <0>
 
 ### Middle Click
-    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType &lt;4>
+    gdbus call --session --dest org.gnome.Mousetweaks --object-path /org/gnome/Mousetweaks --method org.freedesktop.DBus.Properties.Set org.gnome.Mousetweaks ClickType <4>
