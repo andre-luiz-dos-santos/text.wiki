@@ -8,6 +8,7 @@ https://kororaproject.org/
 
 * https://extensions.gnome.org/extension/779/clipboard-indicator/
 * https://extensions.gnome.org/extension/844/maximus-two/
+* https://extensions.gnome.org/extension/10/windownavigator/
 
 ### Cursor Size
 
